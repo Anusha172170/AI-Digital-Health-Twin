@@ -40,6 +40,40 @@ AI-Digital-Health-Twin/
 
 Each module is organized to support the development of the AI-Based Digital Health Twin system.
 
+## 🏗️ Proposed System Architecture & Data Flow
+
+The AI Digital Health Twin system follows a wearable-to-cloud architecture to collect health parameters, process the data, and generate AI-based health risk predictions.
+
+### System Workflow
+
+1. **Health Data Collection:** Wearable sensors collect health parameters such as heart rate, SpO₂, body temperature and other supported measurements.
+2. **ESP32 Processing:** The ESP32 microcontroller receives sensor readings and prepares the data for transmission.
+3. **Data Transmission:** Data is transmitted to the mobile application using Bluetooth or Wi-Fi.
+4. **Mobile Application:** The Flutter application displays the collected health information.
+5. **Backend Processing:** FastAPI receives the data, validates it and prepares it for further processing.
+6. **Database Storage:** MongoDB stores health readings and relevant prediction records.
+7. **Machine Learning:** The XGBoost model analyses the available health features and estimates potential health risks.
+8. **Explainable AI:** SHAP helps explain which input features influenced the model prediction.
+9. **Final Output:** The mobile application displays health readings and AI-based risk assessment.
+
+### Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[Wearable Health Sensors] --> B[ESP32 Microcontroller]
+    B --> C[Bluetooth / Wi-Fi]
+    C --> D[Flutter Mobile Application]
+    D --> E[FastAPI Backend]
+    E --> F[Data Preprocessing]
+    F --> G[MongoDB Database]
+    F --> H[XGBoost ML Model]
+    H --> I[SHAP Explainable AI]
+    I --> J[Health Risk Assessment]
+    J --> K[Mobile Dashboard]
+```
+
+**Note:** This represents the proposed architecture. Actual implementation and sensor integration will be validated during development.
+
 
 ## 📅 Detailed Plan of Action (Project Roadmap)
 
