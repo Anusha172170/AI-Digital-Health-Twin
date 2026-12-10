@@ -16,6 +16,31 @@ The proposed implementation utilizes **Flutter** for mobile application developm
 
 ---
 
+
+
+
+## 📁 Project Structure
+
+The project is organized into the following modules:
+
+```text
+AI-Digital-Health-Twin/
+│
+├── Architecture/          # System architecture and design
+├── Documentation/         # Project documentation
+├── docs/validation/       # Validation documents
+├── lib/                   # Application source code
+├── ml_engine/              # Machine learning components
+├── tests/                  # Testing and validation
+├── wearable_integration/  # Wearable and IoMT integration
+│
+├── .gitignore
+└── README.md
+```
+
+Each module is organized to support the development of the AI-Based Digital Health Twin system.
+
+
 ## 📅 Detailed Plan of Action (Project Roadmap)
 
 To ensure systematic completion of the project, the workflow is divided into 5 structured phases across the academic timeline:
